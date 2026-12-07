@@ -125,7 +125,7 @@ Students moving to a new city for college often struggle to find an affordable P
 - **VS Code** with Live Server for development
 - **Git and GitHub** for version control
 - **GitHub Pages** for hosting
-
+- **Claude AI** for knowledge
 ## Project info
 
 - **Project:** StayNearby – An Online PG Finder for Students
